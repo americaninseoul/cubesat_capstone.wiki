@@ -1,7 +1,7 @@
 # Overview
 This page provides training on security principles and concepts regarding communication between two computers. Methods to protect networks are constantly changing, so this will provide some basic information to get you started.
 
-Networks are collections of devices and applications. When linked together, these assets serve core business functions. Network managers can place devices on different network segments, while they may also be geographically distant. But they are all part of the same community of workstations, servers, switches, and gateways./
+Networks are collections of devices and applications. When linked together, these assets serve core business functions. Network managers can place devices on different network segments, while they may also be geographically distant. But they are all part of the same community of workstations, servers, switches, and gateways.\
 ![Overview](images/overview_image.png)
 
 # Main Types
@@ -76,7 +76,7 @@ Authentication verifies the origin of a message.
 
 Integrity proves the contents of a message have not been changed since it was sent.
 
-Nonrepudiation prevents senders from denying they sent the encrypted message./
+Nonrepudiation prevents senders from denying they sent the encrypted message.\
 ![Encryption Operation](images/encryption_operation.png)
 
 ### What are the benefits of encryption?
