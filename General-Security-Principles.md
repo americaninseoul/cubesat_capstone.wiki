@@ -1,5 +1,3 @@
-# General Cybersecurity Principles
-
 # Overview
 
 This page teaches foundational security principles and concepts. The understanding of these concepts will make the reader less of a risk to their environment.
@@ -49,17 +47,17 @@ The tools attackers use are good at guessing common patterns in passwords. Havin
 
 Examples of 10 char passwords of varying levels of randomization:
 
-1111111111 200 MILLISECONDS
+`1111111111` 200 MILLISECONDS
 
-1234567890 INSTANTLY
+`1234567890` INSTANTLY
 
-qwertyuiop INSTANTLY
+`qwertyuiop` INSTANTLY
 
-mmmmmyyyyy 58 MINUTES
+`mmmmmyyyyy` 58 MINUTES
 
-sgocnggmrx 58 MINUTES
+`sgocnggmrx` 58 MINUTES
 
-fakedgcsmh 58 MINUTES
+`fakedgcsmh` 58 MINUTES
 
 #### Password Length
 
