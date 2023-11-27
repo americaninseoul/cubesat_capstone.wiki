@@ -1,5 +1,6 @@
 Welcome to the cubesat_capstone wiki!
 
-[General Security Principles](General-Security-Principles)
+### Training Documentation
 
-[Network Security](Network-Security)
+* [General Security Principles](General-Security-Principles)
+* [Network Security](Network-Security)
