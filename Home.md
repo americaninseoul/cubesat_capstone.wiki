@@ -1,3 +1,3 @@
 Welcome to the cubesat_capstone wiki!
 
-[a relative link](Network-Security)
+[Network Security](Network-Security)
