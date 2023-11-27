@@ -1,5 +1,5 @@
 Welcome to the cubesat_capstone wiki!
 
-[General Security Practices](General-Security-Practices)
+[General Security Principles](General-Security-Principles)
 
 [Network Security](Network-Security)
