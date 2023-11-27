@@ -24,7 +24,7 @@ The best way to defend against phishing attacks is to never click on links from 
 
 An attacker may possess complex tools that can guess thousands of different passwords a second. Using strong passwords is essential to secure operations. Password strength is influenced by a few factors, some more important than others:
 
-#### Password complexity (Character sets) MODERATELY STRENGTHENS
+#### Password complexity
 
 Some passwords you’ve made in the past required you to use **symbols**, **uppercase** and **lowercase** letters, and **numbers** as opposed to just letters.
 
