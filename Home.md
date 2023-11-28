@@ -10,7 +10,6 @@ These pages are dedicated to providing general security training to engineers wi
 * [Network Security](Network-Security)
 * [Security Mindset](Security-Mindset)
 * [Secure Coding](Secure-Coding)
-* [PICS](https://github.com/americaninseoul/cubesat_capstone/wiki/PICS)
 
 ### Licensing Documentation
 * links :)
