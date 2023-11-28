@@ -13,3 +13,22 @@ Communicating with the satellite requires using radio communication which falls 
 # Technical Information
 
 # Follow-Up Information
+There are 9 pieces of follow-up information that the FCC will ask for. It is best to collect this information as soon as possible as there are only 30 days to given for you to collect and submit this information.
+
+## Orbital Debris Assessment Report (ODAR)
+
+## SpaceCap Data File
+
+## ITU Cover Letter
+
+## ITU Cost Recovery Letter
+
+## NOAA License
+
+## IARU Coordination Letter
+
+## Transmitter & Receiver Antenna Information
+
+## Orbital Characteristics
+
+## Satellite Termination Contact
