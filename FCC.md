@@ -23,6 +23,10 @@ The following information is required in the first section of FCC FORM 442:
 * **Yes/No Question**: Is the equpiment listed capable of station identification in any of the capacities listed here: https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-5/subpart-C/section-5.115?
 * Is the applicant: an Individual, an Association, a Partnership, a Corporation, or Other? (If other, create a text document describing the applicant type)
 * **Yes/No Question**: Is the applicant "a foreign government or a representative of a foreign government"?
+* **Yes/No Question**: "Has applicant or any party to this application had any FCC station license or permit revoked or any
+application for permit, license or renewal denied by this Commission"? If yes, create a text document that has the call sign 
+* **Yes/No Question**:
+* **Yes/No Question**:
 
 # Technical Information
 
