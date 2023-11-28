@@ -19,3 +19,4 @@ These pages are dedicated to providing general security training to engineers wi
 
 ### Security Documentation
 * [PICS](https://github.com/americaninseoul/cubesat_capstone/wiki/PICS)
+* [Securing the Satellite](https://github.com/americaninseoul/cubesat_capstone/wiki/Securing-the-Satellite)
