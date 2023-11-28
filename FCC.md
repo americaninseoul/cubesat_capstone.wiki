@@ -18,7 +18,7 @@ The following information is required in the first section of FCC FORM 442:
 * Yes/No Question: Is this application for a research project? (NOTE: If the answer is yes, a text document that describes the nature of the research project, how the "communication facilities requested" are necessary for the research project, and describe how existing "communications facilities are inadequate".)
 * If the previous 3 Yes/No questions were all "NO", create a text document that describes "the complete program of research and experimentation proposed including description of equipment and theory of operation", "the specific objectives sought to be accomplished", and "how the program of experimentation has a reasonable promise of contribution to the development, extension, expansion or utilization of the radio art, or is along line not already investigated". 
 * How long will this project last, including the lifetime of the satellite?
-* Yes/No Question:
+* Yes/No Question: If this application is granted, will it have a "significant environmental impact"? (See "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-1/subpart-I/section-1.1307" for more details on what is considered "significant environmental impact")
 
 # Technical Information
 
