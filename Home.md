@@ -14,8 +14,8 @@ These pages are dedicated to providing general security training to engineers wi
 ### Licensing Documentation
 * [FCC](FCC)
 * [IARU](IARU)
-* * [Ham Radio](Ham-Radio)
-* * [ITU](ITU)
+  * [Ham Radio](Ham-Radio)
+  * [ITU](ITU)
 * [NOAA](NOAA)
 
 ### Security Documentation
