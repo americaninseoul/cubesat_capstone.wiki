@@ -29,20 +29,20 @@ The following information is required in the first section of FCC FORM 442:
 # Follow-Up Information
 There are 9 pieces of follow-up information that the FCC will ask for. It is best to collect this information as soon as possible as there are only 30 days to given for you to collect and submit this information.
 
-## Orbital Debris Assessment Report (ODAR)
+### Orbital Debris Assessment Report (ODAR)
 
-## SpaceCap Data File
+### SpaceCap Data File
 
-## ITU Cover Letter
+### ITU Cover Letter
 
-## ITU Cost Recovery Letter
+### ITU Cost Recovery Letter
 
-## NOAA License
+### NOAA License
 
-## IARU Coordination Letter
+### IARU Coordination Letter
 
-## Transmitter & Receiver Antenna Information
+### Transmitter & Receiver Antenna Information
 
-## Orbital Characteristics
+### Orbital Characteristics
 
-## Satellite Termination Contact
+### Satellite Termination Contact
