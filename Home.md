@@ -12,7 +12,11 @@ These pages are dedicated to providing general security training to engineers wi
 * [Secure Coding](Secure-Coding)
 
 ### Licensing Documentation
-* links :)
+* [FCC](FCC)
+* [IARU](IARU)
+* * [Ham Radio](Ham-Radio)
+* * [ITU](ITU)
+* [NOAA](NOAA)
 
 ### Security Documentation
 * [PICS](https://github.com/americaninseoul/cubesat_capstone/wiki/PICS)
