@@ -15,7 +15,7 @@ These pages are dedicated to providing general security training to engineers wi
 * [FCC](FCC)
   * [IARU](IARU)
   * [Ham Radio](Ham-Radio)
-* [NOAA](NOAA)
+* [NOAA](NOAA Licensing & Regulatory Compliance)
 
 ### Security Documentation
 * [PICS](https://github.com/americaninseoul/cubesat_capstone/wiki/PICS)
