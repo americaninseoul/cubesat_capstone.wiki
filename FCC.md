@@ -21,7 +21,8 @@ The following information is required in the first section of FCC FORM 442:
 * **Yes/No Question**: If this application is granted, will it have a "significant environmental impact"? (See https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-1/subpart-I/section-1.1307 for more details on what is considered "significant environmental impact")
 * List the following information for the transmitting equipment that will be in use: Manufacturer, Model Number, Number of Units, and if the equipment is experimental (Yes/No)
 * **Yes/No Question**: Is the equpiment listed capable of station identification in any of the capacities listed here: https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-5/subpart-C/section-5.115?
-* Is this application
+* Is the applicant: an Individual, an Association, a Partnership, a Corporation, or Other? (If other, create a text document describing the applicant type)
+* **Yes/No Question**: Is the applicant "a foreign government or a representative of a foreign government"?
 
 # Technical Information
 
