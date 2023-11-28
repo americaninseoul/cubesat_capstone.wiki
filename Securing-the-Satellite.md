@@ -4,4 +4,4 @@ In recent years, there has been a surge in cyberattacks targeting CubeSats, with
 
 To address this growing threat, in March 2022, the FBI and CISA recommended that satellite communications providers adopt fundamental security measures, including encryption, monitoring, and patching. Two months later, Space Delta 6 of the US Space Force responded by adding four new squadrons to enhance military defense capabilities and modernize aging satellite control infrastructure. In collaboration, the National Institute of Standards and Technology (NIST), MITRE, and Aerospace Corp., a nonprofit government contractor, developed frameworks for modeling threats and devising countermeasures against space-based cyber threats.
 
-![Cubesat-Image](https://github.com/amilova4/Cubesat-photos.git)
+![Cubesat-Image](https://github.com/amilova4/Cubesat-photos/blob/main/Cubesat.jpg)
