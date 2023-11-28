@@ -1,0 +1,7 @@
+## Overview
+
+In recent years, there has been a surge in cyberattacks targeting CubeSats, with hackers attempting to compromise the data intended for transmission from satellites to ground stations. A few months ago, a team successfully breached a satellite's security at Def Con. Just last year, Russian hackers disrupted the Ukrainian satellite Internet service provider Viasat during its ground invasion. On November 18, the pro-Russian hacktivist group Killnet executed a distributed denial-of-service (DDoS) attack against SpaceX's Starlink system, which was providing crucial connectivity to isolated regions in Ukraine.
+
+To address this growing threat, in March 2022, the FBI and CISA recommended that satellite communications providers adopt fundamental security measures, including encryption, monitoring, and patching. Two months later, Space Delta 6 of the US Space Force responded by adding four new squadrons to enhance military defense capabilities and modernize aging satellite control infrastructure. In collaboration, the National Institute of Standards and Technology (NIST), MITRE, and Aerospace Corp., a nonprofit government contractor, developed frameworks for modeling threats and devising countermeasures against space-based cyber threats.
+
+![Cubesat](https://mpg.igp.ethz.ch/research/satellite-mission.html)
