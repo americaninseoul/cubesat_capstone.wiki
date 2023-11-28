@@ -9,6 +9,7 @@ Communicating with the satellite requires using radio communication which falls 
 
 
 # Applicant & Administrative Information
+
 The following information is required in the first section of FCC FORM 442:
 * Name of the Applicant (use the name of the company/group if this is not an individual effort)
 * Mailing Address
