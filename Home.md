@@ -1,8 +1,7 @@
 ### Overview
-Welcome to our wiki! We are a BYU Cybersecurity capstone team working with another BYU engineering capstone team to build a satellite and get it in orbit. Our role in the project was to license the satellite with the required government agencies, secure the satellite communication systems, and ensure the security compliance of the satellite to any applicable laws and regulations. 
+Welcome to our wiki! We are a BYU Cybersecurity capstone team working with another BYU engineering capstone team to build a satellite (BYU-MAYANSAT) and get it in orbit. Our role in the project was to license the satellite with the required government agencies, secure the satellite communication systems, and ensure the security compliance of the satellite to any applicable laws and regulations. 
 
 This wiki aims to aid future college level teams in getting their satellite licensed, secured and compliant. Below is an overview with links to our various instruction sets. 
-
 
 ### Training Documentation
 These pages are dedicated to providing general security training to engineers with little to no security experience. They do not provide specific instructions on the processes required to secure anything. We suggest reviewing these training materials before working on any configuration of the satellite or ground station systems. 
