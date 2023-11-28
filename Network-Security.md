@@ -2,7 +2,7 @@
 This page provides training on security principles and concepts regarding communication between two computers. Methods to protect networks are constantly changing, so this will provide some basic information to get you started.
 
 Networks are collections of devices and applications. When linked together, these assets serve core business functions. Network managers can place devices on different network segments, while they may also be geographically distant. But they are all part of the same community of workstations, servers, switches, and gateways.\
-![Overview](https://github.com/americaninseoul/cubesat_capstone/blob/main/images/overview_image.png)
+\![Overview](https://github.com/americaninseoul/cubesat_capstone/blob/main/images/overview_image.png)
 
 # Main Types
 There are several ingredients of networking security policies. Common approaches include:
@@ -77,7 +77,7 @@ Encryption plays an important role in securing many different types of informati
 **Integrity** proves the contents of a message have not been changed since it was sent.
 
 **Nonrepudiation** prevents senders from denying they sent the encrypted message.\
-![Encryption Operation](https://github.com/americaninseoul/cubesat_capstone/blob/main/images/encryption_operation.png)
+\![Encryption Operation](https://github.com/americaninseoul/cubesat_capstone/blob/main/images/encryption_operation.png)
 
 ### What are the benefits of encryption?
 The primary purpose of encryption is to protect the confidentiality of digital data stored on computer systems or transmitted over the internet or any other computer network.
