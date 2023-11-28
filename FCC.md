@@ -9,6 +9,15 @@ Communicating with the satellite requires using radio communication which falls 
 
 
 # Applicant & Administrative Information
+The following information is required in the first section of FCC FORM 442:
+* Name of the Applicant (use the name of the company/group if this is not an individual effort)
+* Mailing Address
+* Yes/No Question: Is this application for fulfilling a government contract?
+* Yes/No Question: Is this application for developing radio equipment to export to foreign governments?
+* Yes/No Question: Is this application for a research project? (NOTE: If the answer is yes, a text document that describes the nature of the research project, how the "communication facilities requested" are necessary for the research project, and describe how existing "communications facilities are inadequate".)
+* If the previous 3 Yes/No questions were all "NO", create a text document that describes "the complete program of research and experimentation proposed including description of equipment and theory of operation", "the specific objectives sought to be accomplished", and "how the program of experimentation has a reasonable promise of contribution to the development, extension, expansion or utilization of the radio art, or is along line not already investigated". 
+* How long will this project last, including the lifetime of the satellite?
+* Yes/No Question:
 
 # Technical Information
 
