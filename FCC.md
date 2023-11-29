@@ -8,6 +8,8 @@ Communicating with the satellite requires using radio communication which falls 
 3. Follow-Up Information
 
 
+***
+
 # Applicant & Administrative Information
 
 The following information is required in the first section of FCC FORM 442:
@@ -28,7 +30,17 @@ application for permit, license or renewal denied by this Commission"? If yes, c
 * **Yes/No Question**:
 * **Yes/No Question**:
 
+***
+
 # Technical Information
+### Anetenna Registration
+* Antenna Purpose - Are you adding a new antenna, deleting an already created antenna, or editing an already created antenna?
+* Transmitter Location - 
+    1. Is the transmitting antenna in a fixed position with a base, mobile without a base, or mobile with a base?
+* Directional Antenna - 
+* Antenna Height - 
+
+***
 
 # Follow-Up Information
 There are 9 pieces of follow-up information that the FCC will ask for. It is best to collect this information as soon as possible as there are only 30 days to given for you to collect and submit this information.
