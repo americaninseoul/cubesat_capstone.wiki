@@ -37,6 +37,7 @@ application for permit, license or renewal denied by this Commission"? If yes, c
 * Antenna Purpose - Are you adding a new antenna, deleting an already created antenna, or editing an already created antenna?
 * Transmitter Location - 
     1. Is the transmitting antenna in a fixed position with a base, mobile without a base, or mobile with a base?
+    2. If the transmitting antenna is fixed, provide the state, county, city/town, and number & street of the antenna's location. If the transmitting antenna is mobile, describe the area of operation.
 * Directional Antenna - 
 * Antenna Height - 
 
