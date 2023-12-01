@@ -38,6 +38,7 @@ application for permit, license or renewal denied by this Commission"? If yes, c
 * Transmitter Location - 
     1. Is the transmitting antenna in a fixed position with a base, mobile without a base, or mobile with a base?
     2. If the transmitting antenna is fixed, provide the state, county, city/town, and number & street of the antenna's location. If the transmitting antenna is mobile, describe the area of operation.
+
 * Directional Antenna - 
 * Antenna Height - 
 
@@ -63,3 +64,6 @@ There are 9 pieces of follow-up information that the FCC will ask for. It is bes
 ### Orbital Characteristics
 
 ### Satellite Termination Contact
+
+
+Please provide the following information: 1. Orbital Debris Assessment Report (ODAR). See http://orbitaldebris.jsc.nasa.gov/ 2. Spacecap data file. https://www.itu.int/en/ITU-R/software/Pages/spacecap.aspx 3. ITU Cover Letter. https://apps.fcc.gov/els/GetAtt.html?id=321220&x=. 4. ITU Cost recovery letter. Please following the format. https://fcc.report/ELS/California-Institute-of-Technology/0284-EX-CN-2021/270858 5. A NOAA license is required for satellites with imaging capabilities. See http://www.nesdis.noaa.gov/CRSRA/licenseHome.html 6. An International Amateur Radio Union (IARU) coordination letter is required, if using amateur bands. http://www.iaru.org/satellite.html 7. Transmitter and Receiver Antennas: - - Space Station Antenna: - Apogee and Perigee - Polarization - Orientation - Dimension: Gain (dbi), Beamwidth (degree), Azimuth (degree clockwise from True North), Elevation (in meter above MSL) , Height (in meter above MSL). - Ground Station Antenna: - Location: lat/long, city, state. - Polarization - Orientation - Dimension: Gain (dbi), Beamwidth (degree), Azimuth (degree clockwise from True North), Elevation (in meter above MSL) , Height (in meter above MSL). 8. Orbital characteristics - Inclination angle (in degree) - Apogee (in km) - Perigee (in km) - Period (in hour) - Number of satellite in the system. - Number of transmitting satellites - Number of receiving satellites. 9. Name and phone of person who will terminate the system if interference occurs.
