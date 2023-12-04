@@ -49,6 +49,30 @@ certifies that no party to the application is subject to a denial of federal ben
     1. **Yes/No Question**: Will the antenna extend more than six meters above the ground, or if mounted on an existing building, will it extend more than six meters above the building, or will the proposed antenna be mounted on an existing structure other than a building?
     2. If yes, provide the overall height above ground to tip of antenna (in meters); elevation of ground at antenna site above mean sea level is; distance to nearest aircraft landing area (in kilometers); list any natural formations of existing man-made structures (hills, trees, water tanks, towers, etc.) which, in the opinion of the applicant, would tend to shield the antenna from aircraft and thereby minimize the aeronautical hazard of the antenna; and, submit as an exhibit a vertical profile sketch of total structure including supporting building, if any, giving heights in meters above ground for all significant features. Clearly indicate existing portion, noting particulars of aviation obstruction lightly already available. Submit this sketch under the "Antenna Drawing" exhibit type
 
+###Antenna Frequency Registration
+For every antenna you create in the previous section, the frequency and transmitting characteristics of that antenna must be registered. The characteristics needed are as follows:
+* Are you: adding a frequency, modifying a frequency, or deleting a frequency?
+* What is the Lower Frequency?
+* What is the Upper Frequency?
+* What are the frequency units: HZ, KHZ, MHZ, or GHZ?
+* What is the maximum R.F. power at the transmitter terminals? 
+* What are the units of power: pW, nW, uW, mW, W, kW, MW, or GW?
+* What is the maximum effective radiated power (ERP) from the antenna? (If pulsed emission, specify peak power)
+* What are the ERP units: pW, nW, uW, mW, W, kW, MW, or GW?
+* What is the level of power measured? Mean or Peak?
+* What is the maximum permissible departure by the center frequency of the frequency band occupied by an emission from the assigned frequency or, by the characteristic frequency of an emission from the reference frequency? (Note: The frequency tolerance is expressed in percent of the assigned or reference frequency.)
+
+###Emission Details
+For every frequency you add, you must add emission characteristics. The emission characteristics are as follows:
+* Are you adding an emission, editing an emission, or deleting an emission?
+* What is the emission designation? (Note: Refer to the following resource for determining the emission designation: https://www.comreg.ie/media/dlm_uploads/2015/12/ComReg0834.pdf)
+* What is the modulation type of the frequency?
+* What is the necessary bandwidth for the frequency?
+* What are the units for the frequency bandwidth: HZ, KHZ, MHZ, or GHZ?
+
+###Final Details
+The final screen will outline all the details of your application and at the bottom of the page there will be two buttons: "Accept" and "Add Data/Make Changes". If you need to add any exhibits to your application, click the "Add Data/Make Changes" button and you will be taken to a screen where you can add the exhibits. **Note:** Your text documents must either be in a PDF or JPEG format. 
+
 ***
 
 # Follow-Up Information
@@ -91,14 +115,14 @@ Transmitter and Receiver Antennas:
      - Orientation 
      - Dimension: Gain (dbi), Beamwidth (degree), Azimuth (degree clockwise from True North), Elevation (in meter above MSL) , Height (in meter above MSL)
 
-### Orbital Characteristics
-     - Inclination angle (in degree) 
-     - Apogee (in km) 
-     - Perigee (in km) 
-     - Period (in hour) 
-     - Number of satellite in the system. 
-     - Number of transmitting satellites 
-     - Number of receiving satellites
+### Orbital Characteristic:
+- Inclination angle (in degree) 
+- Apogee (in km) 
+- Perigee (in km) 
+- Period (in hour) 
+- Number of satellite in the system. 
+- Number of transmitting satellites 
+- Number of receiving satellites
 
 ### Satellite Termination Contact
 Name and phone of person who will terminate the system if interference occurs
