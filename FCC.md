@@ -26,9 +26,12 @@ The following information is required in the first section of FCC FORM 442:
 * Is the applicant: an Individual, an Association, a Partnership, a Corporation, or Other? (If other, create a text document describing the applicant type)
 * **Yes/No Question**: Is the applicant "a foreign government or a representative of a foreign government"?
 * **Yes/No Question**: "Has applicant or any party to this application had any FCC station license or permit revoked or any
-application for permit, license or renewal denied by this Commission"? If yes, create a text document that has the call sign 
-* **Yes/No Question**:
-* **Yes/No Question**:
+application for permit, license or renewal denied by this Commission"? If yes, create a text document that has the call sign of the rejected/revoked license or the revoked permit and the circumstances.
+* **Yes/No Question**: Will applicant be owner and operator of the station?
+* For the person who can best handle inquiries pertaining to this application, give the **first name, last name, title, phone number, and email address**. 
+* **Yes/No Question**: "By checking "YES", the individual applicant certifies that he or she is eligible for this license. This requires that he or she is not subject to a denial of federal benefits, including FCC benefits, as a result of a drug offense conviction pursuant to Section 5301 of the
+Anti-Drug Abuse Act of 1988, 21 U.S.C 862. A non-individual applicant, eg., corporation. partnership or other unincorporated association,
+certifies that no party to the application is subject to a denial of federal benefits, pursuant to that section. For definition of a "party" for these purposes, see 47CFR 1.2002(b)"
 
 ***
 
@@ -40,7 +43,11 @@ application for permit, license or renewal denied by this Commission"? If yes, c
     2. If the transmitting antenna is fixed, provide the state, county, city/town, and number & street of the antenna's location. If the transmitting antenna is mobile, describe the area of operation.
 
 * Directional Antenna - 
+    1. **Yes/No Question**: Is a directional antenna (other than radar) used?
+    2. If yes, provide the width of beam in degrees at the half power point, orientation in horizontal plane (degrees from True North), and orientation in vertical plane (degrees from horizontal).
 * Antenna Height - 
+    1. **Yes/No Question**: Will the antenna extend more than six meters above the ground, or if mounted on an existing building, will it extend more than six meters above the building, or will the proposed antenna be mounted on an existing structure other than a building?
+    2. If yes, provide the overall height above ground to tip of antenna (in meters); elevation of ground at antenna site above mean sea level is; distance to nearest aircraft landing area (in kilometers); list any natural formations of existing man-made structures (hills, trees, water tanks, towers, etc.) which, in the opinion of the applicant, would tend to shield the antenna from aircraft and thereby minimize the aeronautical hazard of the antenna; and, submit as an exhibit a vertical profile sketch of total structure including supporting building, if any, giving heights in meters above ground for all significant features. Clearly indicate existing portion, noting particulars of aviation obstruction lightly already available. Submit this sketch under the "Antenna Drawing" exhibit type
 
 ***
 
