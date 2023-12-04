@@ -49,7 +49,7 @@ certifies that no party to the application is subject to a denial of federal ben
     1. **Yes/No Question**: Will the antenna extend more than six meters above the ground, or if mounted on an existing building, will it extend more than six meters above the building, or will the proposed antenna be mounted on an existing structure other than a building?
     2. If yes, provide the overall height above ground to tip of antenna (in meters); elevation of ground at antenna site above mean sea level is; distance to nearest aircraft landing area (in kilometers); list any natural formations of existing man-made structures (hills, trees, water tanks, towers, etc.) which, in the opinion of the applicant, would tend to shield the antenna from aircraft and thereby minimize the aeronautical hazard of the antenna; and, submit as an exhibit a vertical profile sketch of total structure including supporting building, if any, giving heights in meters above ground for all significant features. Clearly indicate existing portion, noting particulars of aviation obstruction lightly already available. Submit this sketch under the "Antenna Drawing" exhibit type
 
-###Antenna Frequency Registration
+### Antenna Frequency Registration
 For every antenna you create in the previous section, the frequency and transmitting characteristics of that antenna must be registered. The characteristics needed are as follows:
 * Are you: adding a frequency, modifying a frequency, or deleting a frequency?
 * What is the Lower Frequency?
@@ -62,7 +62,7 @@ For every antenna you create in the previous section, the frequency and transmit
 * What is the level of power measured? Mean or Peak?
 * What is the maximum permissible departure by the center frequency of the frequency band occupied by an emission from the assigned frequency or, by the characteristic frequency of an emission from the reference frequency? (Note: The frequency tolerance is expressed in percent of the assigned or reference frequency.)
 
-###Emission Details
+### Emission Details
 For every frequency you add, you must add emission characteristics. The emission characteristics are as follows:
 * Are you adding an emission, editing an emission, or deleting an emission?
 * What is the emission designation? (Note: Refer to the following resource for determining the emission designation: https://www.comreg.ie/media/dlm_uploads/2015/12/ComReg0834.pdf)
@@ -70,7 +70,7 @@ For every frequency you add, you must add emission characteristics. The emission
 * What is the necessary bandwidth for the frequency?
 * What are the units for the frequency bandwidth: HZ, KHZ, MHZ, or GHZ?
 
-###Final Details
+### Final Details
 The final screen will outline all the details of your application and at the bottom of the page there will be two buttons: "Accept" and "Add Data/Make Changes". If you need to add any exhibits to your application, click the "Add Data/Make Changes" button and you will be taken to a screen where you can add the exhibits. **Note:** Your text documents must either be in a PDF or JPEG format. 
 
 ***
