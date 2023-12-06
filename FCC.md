@@ -79,6 +79,8 @@ The final screen will outline all the details of your application and at the bot
 There are 9 pieces of follow-up information that the FCC will ask for. It is best to collect this information as soon as possible as there are only 30 days to given for you to collect and submit this information.
 
 ### Orbital Debris Assessment Report (ODAR)
+
+
 http://orbitaldebris.jsc.nasa.gov/
 
 ### SpaceCap Data File
