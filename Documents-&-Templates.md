@@ -1,1 +1,1 @@
-Placeholder Text
+This page is dedicated to all the useful documents and templates that may be a necessary for teams following the same process.
