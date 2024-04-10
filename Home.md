@@ -22,12 +22,12 @@ In order to get the satellite compliant with government licensing and regulation
 
 ### Security Documentation
 The following documents will guide you through our process for performing various security activities on the involved systems.
-* [Ground Station](https://github.com/americaninseoul/cubesat_capstone/wiki/Ground-Station)
-* [Securing the Satellite](https://github.com/americaninseoul/cubesat_capstone/wiki/Securing-the-Satellite)
+* [Ground Station](Ground-Station)
+* [Securing the Satellite](Securing-the-Satellite)
 
 ### Documents & Templates
 The following pages were created in order to provide a single place for the documentation, and related templates, created and used throughout the duration of this project.
 - [Overview](Documentation-Overview)
 - [Incident Response Plan]()
 - [ISO 270001]()
-- [Risk Assessment]
+- [Risk Assessment]()
