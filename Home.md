@@ -15,7 +15,7 @@ We created these documents at the request of our sponsor in order to educate the
 
 ### Licensing Documentation
 In order to get the satellite compliant with government licensing and regulations we followed the processes detailed in the following documents. We included all of our many lessons learned for each license in hopes that other teams can get through the process quicker. DO NOT DELAY THE LICENSING PROCESS. Start immediately. 
-* [FCC & ITU](FCC)
+* [FCC & ITU](FCC-&-ITU)
 * [IARU](IARU)
   * [Ham Radio](Ham-Radio)
 * [NOAA](NOAA-Licensing-&-Regulatory-Compliance)
