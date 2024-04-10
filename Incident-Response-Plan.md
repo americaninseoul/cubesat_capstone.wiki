@@ -1,0 +1,1 @@
+Summary of Incident Response Plan Creation and its purpose; include 1-2 sentences on the purpose of the template
