@@ -24,3 +24,6 @@ In order to get the satellite compliant with government licensing and regulation
 The following documents will guide you through our process for performing various security activities on the involved systems.
 * [Ground Station](https://github.com/americaninseoul/cubesat_capstone/wiki/Ground-Station)
 * [Securing the Satellite](https://github.com/americaninseoul/cubesat_capstone/wiki/Securing-the-Satellite)
+
+### Documents & Templates
+- [Overview] (https://github.com/americaninseoul/cubesat_capstone/wiki/
