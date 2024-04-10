@@ -26,4 +26,5 @@ The following documents will guide you through our process for performing variou
 * [Securing the Satellite](https://github.com/americaninseoul/cubesat_capstone/wiki/Securing-the-Satellite)
 
 ### Documents & Templates
-- [Overview] (https://github.com/americaninseoul/cubesat_capstone/wiki/
+- [Overview] (https://github.com/americaninseoul/cubesat_capstone/wiki/Documentation-Overview)
+- 
