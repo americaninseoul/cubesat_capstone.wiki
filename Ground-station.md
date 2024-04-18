@@ -8,3 +8,8 @@ The ground station is a computer designed for collecting data from the antenna t
 * Conduct a vulnerability scan using open-source tools such as OpenVas.
 * Implementing necessary security measures without interfering with its functionality with the CubeSat.
 * Providing detailed documentation for the future teams that will be involved with this project. 
+
+## Tools
+
+For scanning the ground station, we used [OpenSCAP](https://www.open-scap.org/download/). 
+For creating a backup, we used rsync and the dd command.
