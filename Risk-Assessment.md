@@ -1,1 +1,2 @@
 Placeholder Text
+[https://github.com/americaninseoul/cubesat_capstone/blob/main/Templates%20%26%20Documents/Risk%20Assessment%20Report%20Template.pdf](https://github.com/americaninseoul/cubesat_capstone/blob/main/Templates%20%26%20Documents/Risk%20Assessment%20Report%20Template.pdf)
