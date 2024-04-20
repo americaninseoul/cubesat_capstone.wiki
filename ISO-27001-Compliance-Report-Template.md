@@ -1,4 +1,4 @@
-# ISO 27001 Compliance Report 
+# ISO 27001 Compliance Report Template
 
 Team Name Here 
 
